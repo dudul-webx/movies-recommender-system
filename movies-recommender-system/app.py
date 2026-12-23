@@ -2,6 +2,9 @@ import streamlit as st
 import pickle
 import pandas as pd 
 import requests
+from pathlib import Path
+
+BASE_DIR = Path(__file__).resolve().parent
 
 def fetch_poster(movie_id):
     for attempt in range(3):
